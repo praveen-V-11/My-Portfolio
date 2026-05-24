@@ -64,11 +64,13 @@ const Contact = () => {
       <div
         id="contact"
         className="
-          container
-          mx-auto
-          p-5
-          min-h-screen
-        "
+  max-w-7xl
+  mx-auto
+  px-5
+  sm:px-8
+  lg:px-12
+  py-10
+"
       >
 
         {/* HEADING */}
