@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme{
+  --color-bg-color: #121826 ; 
+  --color-btn-color: #3EC120 ; 
+  --color-div-color:#1F1742; 
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
